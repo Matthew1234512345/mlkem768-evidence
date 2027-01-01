@@ -1,0 +1,62 @@
+[acvp] 編譯 ...
+[acvp] 模擬中（5 個 case，每個跑 KeyGen+Encaps+Decaps）...
+   ACVP: case 0 cmd 0 wait=188418 cycles fail=0
+   ACVP: case 0 cmd 1 wait=221912 cycles fail=0
+   ACVP: case 0 cmd 2 wait=317322 cycles fail=0
+   ACVP: ---- case 1/10 finished ----
+   ACVP: case 1 cmd 0 wait=188350 cycles fail=0
+   ACVP: case 1 cmd 1 wait=221670 cycles fail=0
+   ACVP: case 1 cmd 2 wait=317636 cycles fail=1
+   ACVP: ---- case 2/10 finished ----
+   ACVP: case 2 cmd 0 wait=188345 cycles fail=0
+   ACVP: case 2 cmd 1 wait=221552 cycles fail=0
+   ACVP: case 2 cmd 2 wait=317468 cycles fail=0
+   ACVP: ---- case 3/10 finished ----
+   ACVP: case 3 cmd 0 wait=188508 cycles fail=0
+   ACVP: case 3 cmd 1 wait=221562 cycles fail=0
+   ACVP: case 3 cmd 2 wait=317522 cycles fail=0
+   ACVP: ---- case 4/10 finished ----
+   ACVP: case 4 cmd 0 wait=188468 cycles fail=0
+   ACVP: case 4 cmd 1 wait=221630 cycles fail=0
+   ACVP: case 4 cmd 2 wait=317538 cycles fail=1
+   ACVP: ---- case 5/10 finished ----
+   ACVP: case 5 cmd 0 wait=188562 cycles fail=0
+   ACVP: case 5 cmd 1 wait=221612 cycles fail=0
+   ACVP: case 5 cmd 2 wait=317590 cycles fail=1
+   ACVP: ---- case 6/10 finished ----
+   ACVP: case 6 cmd 0 wait=188546 cycles fail=0
+   ACVP: case 6 cmd 1 wait=221830 cycles fail=0
+   ACVP: case 6 cmd 2 wait=317554 cycles fail=0
+   ACVP: ---- case 7/10 finished ----
+   ACVP: case 7 cmd 0 wait=188420 cycles fail=0
+   ACVP: case 7 cmd 1 wait=221831 cycles fail=0
+   ACVP: case 7 cmd 2 wait=317486 cycles fail=1
+   ACVP: ---- case 8/10 finished ----
+   ACVP: case 8 cmd 0 wait=188246 cycles fail=0
+   ACVP: case 8 cmd 1 wait=221510 cycles fail=0
+   ACVP: case 8 cmd 2 wait=317376 cycles fail=0
+   ACVP: ---- case 9/10 finished ----
+   ACVP: case 9 cmd 0 wait=188422 cycles fail=0
+   ACVP: case 9 cmd 1 wait=221632 cycles fail=0
+   ACVP: case 9 cmd 2 wait=317488 cycles fail=1
+   ACVP: ---- case 10/10 finished ----
+   ACVP: SIM DONE (10 cases)
+
+ACVP ML-KEM-768 — 10 cases
+==============================================================================
+case KeyGen   ek     dk   Encaps   ct   Decaps
+     tcId                 ss            ss    
+------------------------------------------------------------------------------
+0    26     PASS   PASS   PASS   PASS   PASS  
+1    27     PASS   PASS   PASS   PASS   PASS  
+2    28     PASS   PASS   PASS   PASS   PASS  
+3    29     PASS   PASS   PASS   PASS   PASS  
+4    30     PASS   PASS   PASS   PASS   PASS  
+5    31     PASS   PASS   PASS   PASS   PASS  
+6    32     PASS   PASS   PASS   PASS   PASS  
+7    33     PASS   PASS   PASS   PASS   PASS  
+8    34     PASS   PASS   PASS   PASS   PASS  
+9    35     PASS   PASS   PASS   PASS   PASS  
+------------------------------------------------------------------------------
+ACVP RESULT: ALL PASS  (50/50 項)
+==============================================================================

@@ -1,0 +1,14 @@
+Copyright (c) 2026 the author of this repository. All rights reserved.
+
+DOCUMENTS
+The HTML page, the PDF, the log files and the markdown files in this repository
+may be read, quoted and redistributed unmodified, with attribution.
+
+IMPLEMENTATION
+No licence, express or implied, is granted to any implementation of the design
+described here - in source, netlist, bitstream or GDS form. Evaluation,
+integration or distribution of the implementation requires a written licence
+signed by the author.
+
+The ML-KEM algorithm is specified in NIST FIPS 203 and is public and
+royalty-free. This notice covers this implementation only.
